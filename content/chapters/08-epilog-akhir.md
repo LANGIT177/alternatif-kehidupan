@@ -14,7 +14,7 @@ Layanan Psikologi
 
 Sudut kanan bawahnya masih tertutup plastik pelindung yang belum dikelupas. Sudah tiga bulan. David selalu lupa, atau selalu memutuskan untuk mengelupasnya besok.
 
-Ruang konseling di lantai dua puskesmas kecamatan itu tidak besar. Satu meja kerja dengan komputer tua yang kipasnya berdengung. Dua kursi berlengan yang saling berhadapan tapi agak menyerong, supaya orang tidak merasa sedang diinterogasi. Sekotak tisu di meja kecil di antara keduanya. Satu kursi lagi di dekat jendela besar yang menghadap parkiran motor dan sebatang pohon mangga yang buahnya selalu habis dilempari anak-anak sekolah sebelum sempat matang. Di rak di belakang meja, di antara buku-buku tebal tentang asesmen dan terapi, terselip sebuah buku sketsa bersampul biru yang sudut-sudutnya lunak seperti kain.
+Ruang konseling di lantai dua puskesmas kecamatan itu tidak besar. Layanannya baru dibuka tahun ini, dan David psikolog pertamanya. Satu meja kerja dengan komputer tua yang kipasnya berdengung. Dua kursi berlengan yang saling berhadapan tapi agak menyerong, supaya orang tidak merasa sedang diinterogasi. Sekotak tisu di meja kecil di antara keduanya. Satu kursi lagi di dekat jendela besar yang menghadap parkiran motor dan sebatang pohon mangga yang buahnya selalu habis dilempari anak-anak sekolah sebelum sempat matang. Kursi itu ia minta sendiri dari gudang pada minggu pertama. Ia tidak pernah menjelaskan kepada siapa pun untuk apa, dan ia sendiri tidak pernah mendudukinya. Di rak di belakang meja, di antara buku-buku tebal tentang asesmen dan terapi, terselip sebuah buku sketsa bersampul biru yang sudut-sudutnya lunak seperti kain.
 
 "Saya gila ya, Dok?"
 
@@ -64,9 +64,9 @@ Bu Rahmi menerima kartu itu dengan dua tangan, seperti menerima sesuatu yang ber
 
 "Makasih, Pak," katanya. "Akhirnya ada yang nggak nyuruh saya lupa."
 
-Setelah ia pergi, David duduk sendirian di ruangan itu dan menulis catatan sesi. Kipas komputer berdengung. Di luar, langit di atas parkiran sudah kelabu sejak siang, dan sekarang titik-titik pertama mulai jatuh di atap kanopi parkir, satu-satu, lalu banyak, lalu terlalu banyak untuk dihitung.
+Setelah ia pergi, David duduk sendirian di ruangan itu dan menulis catatan sesi. Kipas komputer berdengung. Di luar, langit di atas parkiran sudah kelabu sejak pagi, dan sekarang titik-titik pertama mulai jatuh di atap kanopi parkir, satu-satu, lalu banyak, lalu terlalu banyak untuk dihitung.
 
-Hujan pertama setelah kemarau yang panjang. Bau tanah basah naik dari parkiran dan masuk lewat celah jendela.
+Hujan siang, seperti hampir setiap hari di kota ini. Orang Bogor sudah lama berhenti menganggapnya peristiwa. Bau tanah basah naik dari parkiran dan masuk lewat celah jendela.
 
 "Nasihat yang bagus."
 
@@ -76,9 +76,9 @@ Melia duduk di kursi di dekat jendela. Kursi yang tadi dilirik Bu Rahmi. Ia tida
 
 "Lama nggak dateng," kata David.
 
-"Lama nggak hujan."
+"Kamu lagi sibuk hidup." Melia mengangkat bahu. "Kan aku yang nyuruh."
 
-Melia tersenyum. David tersenyum balik.
+Ia tersenyum. David tersenyum balik.
 
 "Belajar dari yang terbaik," katanya.
 
@@ -110,25 +110,23 @@ Warung soto Mas Yanto ada di seberang jalan, di bawah terpal biru yang ditopang 
 
 "Iya, Mas."
 
-Mas Yanto tidak pernah bertanya kenapa dua. Sudah tiga bulan, sejak David mulai bekerja di puskesmas itu, dan setiap kali hujan, pesanannya selalu sama. Gelas kedua selalu kembali ke dapur dalam keadaan utuh, tehnya sudah dingin. Mas Yanto mengangkatnya tanpa komentar, seperti mengangkat gelas siapa saja.
+Mas Yanto tidak pernah bertanya kenapa dua. Sudah tiga bulan, sejak David mulai bekerja di puskesmas itu, pesanannya tidak pernah berubah, juga pada hari-hari ketika hanya David yang duduk di bangku itu. Gelas kedua selalu kembali ke dapur dalam keadaan utuh, tehnya sudah dingin. Mas Yanto mengangkatnya tanpa komentar, seperti mengangkat gelas siapa saja.
 
 Mereka duduk di bangku kayu panjang yang menghadap jalan. Melia di sebelah kirinya, seperti biasa.
 
-"Sarah apa kabar?" tanya Melia.
+"Plastiknya belum kamu kelupas," kata Melia.
 
-"Mau nikah. Bulan depan. Aku diundang."
+"Plastik apa?"
 
-"Kamu dateng?"
+"Papan nama. Pojok kanan bawah."
 
-"Dateng."
+"Besok."
 
-"Sendirian?"
-
-David menatap uap yang naik dari mangkuk sotonya. "Lihat nanti."
+"Kamu bilang besok udah tiga bulan."
 
 Melia tertawa. Tidak sekeras dulu. Atau barangkali sama kerasnya, hanya saja sekarang David mendengarnya dari tempat yang lebih jauh.
 
-Mereka makan, atau David makan dan Melia menemaninya, seperti dulu di kantin SMK, seperti di kafe-kafe dan warung-warung yang tak terhitung lagi jumlahnya. Di sekeliling mereka, Jakarta berjalan seperti biasa dalam hujan: ojek dengan jas hujan plastik warna-warni, seorang ibu menuntun anaknya melompati genangan, pedagang kerupuk berteduh di emperan toko dengan kaleng-kaleng besarnya. Orang-orang dengan cerita mereka sendiri, dengan kursi kosong mereka sendiri.
+Mereka makan, atau David makan dan Melia menemaninya, seperti dulu di kantin SMK, seperti di kafe-kafe dan warung-warung yang tak terhitung lagi jumlahnya. Di sekeliling mereka, Bogor berjalan seperti biasa dalam hujan: angkot yang ngetem di mulut gang dengan pintu terbuka, ojek dengan jas hujan plastik warna-warni, seorang ibu menuntun anaknya melompati genangan, pedagang kerupuk berteduh di emperan toko dengan kaleng-kaleng besarnya. Orang-orang dengan cerita mereka sendiri, dengan kursi kosong mereka sendiri.
 
 "Buku sketsanya masih kamu simpen?" tanya Melia.
 
@@ -154,16 +152,54 @@ Hangat.
 
 Atau ingatannya tentang hangat. David sudah lama berhenti mempersoalkan bedanya.
 
-Mereka duduk seperti itu sampai hujan mereda. Di gelas kedua, uapnya naik pelan, lalu habis. Nanti Mas Yanto akan mengangkatnya tanpa bertanya, dan David akan membayar untuk dua, menyeberang kembali ke ruangannya dengan payung yang dipegang sedikit miring ke kiri, lalu duduk lagi di meja kerjanya di depan jendela.
+"Kamu masih inget yang aku bilang di kos dulu?" tanya Melia.
 
-Kursi di dekat jendela itu hampir selalu kosong sekarang.
+"Kalau kamu jarang dateng, bukan berarti kamu pergi." David memandangi tirai air di depan mereka. "Berarti aku lagi sibuk hidup."
 
-Hampir.
+"Terus?"
+
+"Terus aku sibuk hidup." Ia tersenyum, dan senyum itu tidak sepenuhnya berhasil. "Ternyata capek juga."
+
+"Tapi kamu suka."
+
+David tidak langsung menjawab. Ia memikirkan Bu Rahmi yang menerima kartu kontrol dengan dua tangan. Grup alumni basket yang setiap Senin pagi dibanjiri stiker selamat pagi dari Pelatih Herman. Ibu, yang sekarang menelepon bukan untuk memastikan ia sudah makan, tapi untuk bercerita soal tetangga yang ribut gara-gara pagar. Ayah, yang baru belajar mengirim pesan suara dan selalu membukanya dengan "Tes, tes."
+
+"Iya," katanya. "Aku suka."
+
+Melia meremas tangannya sekali. "Berarti aku nggak salah nyuruh."
+
+"Mel."
+
+"Hm?"
+
+"Kalau suatu hari kamu nggak dateng lagi. Sama sekali."
+
+"Kamu nggak usah nyari." Melia menatapnya. Mata cokelat kehijauan itu tidak sedih, dan justru itu yang membuat dada David sesak. "Aku nggak ke mana-mana, David. Aku cuma nggak perlu nungguin kamu di kursi itu lagi."
+
+David mengangguk. Ia tidak sanggup bilang apa-apa. Kali ini diam itu untuk dirinya sendiri, dan ia membiarkannya.
+
+Mereka duduk seperti itu lama, sampai soto di mangkuk David habis dan hujan tinggal gerimis. Ketika Mas Yanto datang mengangkat mangkuk, tangan David hanya menggenggam udara lembap. Bangku di sebelah kirinya kosong. Gelas kedua sudah tidak beruap.
+
+David membayar untuk dua, seperti biasa, lalu menyeberang kembali ke puskesmas. Di tengah jalan ia sadar payungnya masih miring ke kiri. Ia meluruskannya.
+
+Di depan pintu ruangannya, ia berhenti. Papan nama akrilik itu masih miring sedikit pada sekrupnya. Di sudut kanan bawah, tepi plastik pelindungnya sudah mulai menguning.
+
+David mengelupasnya pelan-pelan dari sudut, sampai lepas seluruhnya. Di bawahnya, akrilik itu bersih dan mengilap, seperti baru dipasang pagi ini.
+
+Ia masuk dan menutup pintu. Kali ini ia tidak kembali ke meja kerjanya. Ia mengambil buku sketsa bersampul biru dari rak, menyeberangi ruangan, dan duduk di kursi dekat jendela.
+
+Dari situ, jendela itu ternyata kelihatan lain. Parkiran yang tergenang memantulkan langit yang mulai terang. Pohon mangga meneteskan sisa hujan dari ujung-ujung daunnya. Di gerbang, satpam mengibaskan air dari payung-payung pinjaman dan menjajarkannya kembali di rak. David tidak tahu apakah ini yang selama ini Melia lihat dari kursi itu. Ia hanya tahu inilah yang ia lihat sekarang.
+
+Ia membuka buku sketsa, melewati gambar dua orang di bawah beringin, sampai ke halaman kosong pertama. Ia mengeluarkan pensil dari saku kemeja dan mulai menggambar jendela itu: kusennya, tetes-tetes air di kacanya, pohon mangga di baliknya. Garisnya kaku. Sudah bertahun-tahun ia tidak menggambar dengan sadar, dan tangannya belum ingat caranya. Tidak apa-apa. Halaman sebelumnya sudah selesai. Halaman ini baru dimulai, dan kali ini tidak ada yang perlu bertanya siapa yang memegang pensilnya.
+
+Besok pagi ia akan melewati perempatan dekat SMP Bantarsari lagi, seperti setiap pagi sejak tiga bulan lalu, menunggu lampu hijau di antara anak-anak berseragam putih biru yang berbagi payung dan berebut tempat di bawahnya. Minggu depan Bu Rahmi akan datang lagi, memeluk tas tangannya di kursi berlengan itu, dan mungkin melirik ke jendela sebelum menjawab. David akan menunggu sampai perempuan itu siap, seperti dulu ia sendiri ditunggu di ruangan berbau minyak kayu putih itu.
+
+Tapi sore ini kursi di dekat jendela itu tidak menunggu siapa-siapa. David sendiri yang duduk di sana, dengan buku sketsa terbuka di pangkuan, menggambar sore yang basah di balik kaca, karena seseorang pernah bilang ia masih harus hidup lama, dan sekarang ia sedang menjalaninya.
 
 ::: penutup
 — Tamat —
 
-*Mungkin kenyataan cuma soal siapa yang saling percaya.*
+*Mungkin kenyataan cuma soal siapa yang saling percaya. Dan kadang, dua orang yang saling membutuhkan sudah cukup untuk membuat segalanya terasa nyata.*
 
 — David & Melia
 :::

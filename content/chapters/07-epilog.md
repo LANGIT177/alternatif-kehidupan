@@ -17,11 +17,11 @@ Ia membuka kantong plastik berisi kembang tabur yang ia beli dari ibu-ibu di ger
 
 Angin bertiup pelan dan menggulingkan sehelai kelopak mawar ke tepi.
 
-"Turnamen waktu itu kita juara. Ketemu Bina Cakrawala lagi di final, menang dua angka lagi." Ia tersenyum. "Bima nangis di podium, terus nyalahin debu."
+"Turnamen waktu itu kita juara. Ketemu Pelita lagi di final, menang dua angka lagi." Ia tersenyum. "Bima nangis di podium, terus nyalahin debu."
 
 Ia duduk di rumput, tidak peduli celana panjangnya kotor.
 
-"Aku keterima di Psikologi UI. Dapet beasiswa. Ibu nangis tiga hari, Ayah nempel pengumumannya di kulkas pakai magnet bentuk durian." Ia memetik sehelai rumput kering dan memilinnya. "Lucu, ya. Jakarta."
+"Aku keterima di Psikologi UI. Dapet beasiswa. Ibu nangis tiga hari, Ayah nempel pengumumannya di kulkas pakai magnet bentuk durian." Ia memetik sehelai rumput kering dan memilinnya. "Lucu, ya. Aku yang dulu nggak mau ngomong sama siapa-siapa, sekarang mau belajar dengerin orang ngomong."
 
 Diam sebentar.
 
@@ -43,7 +43,7 @@ Melia berdiri di belakangnya, di jalan setapak di antara makam-makam, memegang k
 
 "Yang lagi aku butuhin."
 
-"Jawaban bagus." Melia duduk di sebelahnya dan menyelipkan rok di bawah lutut. "Jadi, Jakarta?"
+"Jawaban bagus." Melia duduk di sebelahnya dan menyelipkan rok di bawah lutut. "Jadi, Depok?"
 
 "Iya."
 
@@ -230,9 +230,9 @@ Dinda mengangguk pelan, seolah mencatat jawaban itu di salah satu halaman berpem
 
 "Makasih, Din."
 
-Pesta berlanjut sampai larut. Satu per satu pamit, menepuk bahunya, memeluknya dengan canggung, berjanji akan mampir kalau ke Jakarta, janji yang mereka semua tahu tidak akan ditepati, dan itu tidak apa-apa. Akhirnya tinggal David, Melia, dan Reza yang menumpuk kursi-kursi di atas meja.
+Pesta berlanjut sampai larut. Satu per satu pamit, menepuk bahunya, memeluknya dengan canggung, berjanji akan main ke Depok, janji yang mereka semua tahu jarang ditepati meski jaraknya cuma sejam naik kereta, dan itu tidak apa-apa. Akhirnya tinggal David, Melia, dan Reza yang menumpuk kursi-kursi di atas meja.
 
-"Makasih udah dateng, Mel," kata Reza ke arah meja tempat Melia duduk. "Jagain David di Jakarta, ya."
+"Makasih udah dateng, Mel," kata Reza ke arah meja tempat Melia duduk. "Jagain David di Depok, ya."
 
 "Selalu," kata Melia.
 
@@ -246,7 +246,7 @@ Mereka berpelukan. Pelukan yang canggung, tangan-tangan yang tidak tahu harus di
 
 ***
 
-Subuh belum selesai ketika mereka tiba di stasiun. Lampu-lampu peron masih menyala putih dan dingin, dan udara berbau solar dan gorengan dari kios yang baru buka. David membawa dua koper dan satu ransel. Ayahnya bersikeras membawakan koper yang lebih berat, dan David membiarkannya.
+Subuh belum selesai ketika mereka tiba di Stasiun Bogor. Lampu-lampu peron masih menyala putih dan dingin, dan udara yang lembap berbau gorengan dari kios yang baru buka. David membawa dua koper dan satu ransel, dan sengaja memilih kereta pertama supaya koper-kopernya tidak menyusahkan orang yang berangkat kerja. Ayahnya bersikeras ikut masuk sampai peron dan membawakan koper yang lebih berat. David membiarkannya.
 
 Ibu menangis sejak di mobil. Ia menangis dengan cara orang yang sudah berjanji tidak akan menangis dan gagal di menit pertama.
 
@@ -254,7 +254,7 @@ Ibu menangis sejak di mobil. Ia menangis dengan cara orang yang sudah berjanji t
 
 "Iya, Bu."
 
-"Telepon tiap Minggu."
+"Telepon tiap Minggu. Sering-sering pulang."
 
 "Iya."
 
@@ -276,17 +276,17 @@ David membeku.
 
 Tiga tahun. Tiga kata. Ayahnya melepaskan pelukan, mundur, dan langsung memalingkan wajah ke arah rel, ke lampu kereta yang mulai terlihat di kejauhan. Rahangnya mengeras. Matanya merah.
 
-David tidak sanggup menjawab. Peluit kereta melengking panjang, dan yang bisa ia lakukan hanya mengangguk, berkali-kali, ke arah punggung ayahnya.
+David tidak sanggup menjawab. Peluit petugas peron melengking panjang, dan yang bisa ia lakukan hanya mengangguk, berkali-kali, ke arah punggung ayahnya.
 
-Di dalam gerbong, ia mencari nomor kursinya. Melia sudah duduk di sana, di dekat jendela, memandang ke luar ke peron yang masih remang.
+Gerbong itu masih lengang. David memilih bangku panjang di dekat pintu dan menjepit kedua kopernya di antara lutut. Melia sudah duduk di sana, setengah memutar badan ke jendela, memandang ke luar ke peron yang masih remang.
 
 "Siap?" tanyanya.
 
 "Buat?"
 
-"Apa pun yang nunggu di Jakarta."
+"Apa pun yang nunggu di sana."
 
-David menaikkan koper ke rak, duduk, dan memangku ranselnya. "Sama kamu? Siap."
+David memangku ranselnya. "Sama kamu? Siap."
 
 Kereta bergerak. Peron bergeser mundur. Ibu melambai. Ayah tidak melambai, tapi tetap berdiri di sana sampai David tidak bisa melihatnya lagi. Lalu kota itu sendiri, atap-atap seng, menara masjid, pucuk beringin di kejauhan, kota yang menjadi rumahnya selama tujuh belas tahun, perlahan menjauh dan hilang di balik tikungan.
 
@@ -296,21 +296,21 @@ David tidak menoleh ke belakang.
 
 "Hm?"
 
-Melia masih memandang ke luar jendela. Sawah-sawah lewat, hijau dan basah oleh embun. "Gimana kalau di Jakarta aku mulai pudar?" Suaranya pelan. "Gimana kalau tempat baru bikin kamu nggak butuh aku lagi?"
+Melia masih memandang ke luar jendela. Rumpun bambu dan kebun pisang di sela atap-atap rumah lewat, basah oleh embun. "Gimana kalau di sana aku mulai pudar?" Suaranya pelan. "Gimana kalau tempat baru bikin kamu nggak butuh aku lagi?"
 
 David memikirkannya. Ia ingin menjawab *nggak akan*, tapi ia tahu Melia akan tahu itu bohong.
 
-"Aku nggak tahu, Mel," katanya jujur. Ia meraih tangan Melia di atas sandaran lengan. "Tapi kalau itu kejadian, aku tetap inget."
+"Aku nggak tahu, Mel," katanya jujur. Ia meraih tangan Melia di atas bangku di antara mereka. "Tapi kalau itu kejadian, aku tetap inget."
 
 Melia menoleh. "Janji?"
 
 "Hari ini aku udah janji ke Ibu. Sekarang ke kamu. Kebanyakan janji."
 
-Melia tertawa keras, seperti dulu, dan David ikut tertawa. Seorang bapak di kursi seberang menurunkan korannya dan menatap anak muda di dekat jendela yang tertawa sendirian sambil menggenggam udara di atas sandaran lengan. Lalu ia mengangkat korannya lagi.
+Melia tertawa keras, seperti dulu, dan David ikut tertawa. Seorang bapak berkemeja kantor di bangku seberang mengangkat mata dari ponselnya dan menatap anak muda berkoper itu, yang tertawa sendirian sambil menggenggam udara di atas bangku. Lalu ia kembali ke ponselnya.
 
 ***
 
-Jakarta, sebenarnya, adalah Depok. Tapi di telepon, Ibu tetap menyebutnya Jakarta, dan setelah minggu pertama David berhenti mengoreksinya.
+Depok sebenarnya cuma sejam dari rumah. Banyak anak Bogor kuliah di UI sambil pulang-pergi naik kereta, dan Ibu sempat menyarankan itu. Tapi psikolog yang ruangannya bau minyak kayu putih itu bilang tidak ada salahnya David mencoba tidur di kamar yang belum menyimpan apa-apa, dan setelah dua malam berpikir, Ibu setuju. Di telepon, Ibu tetap bicara seolah David merantau ke pulau lain. Setelah minggu pertama, David berhenti mengoreksinya.
 
 Kamar kosnya ada di gang sempit di belakang deretan tempat fotokopi dan warung pecel lele. Tiga kali empat meter: satu kasur, satu meja, satu lemari plastik, satu jendela yang menghadap atap-atap seng tetangga dan, jauh di sana, menara-menara apartemen di sepanjang Margonda yang lampunya menyala sampai pagi. Kamar mandinya di luar, dipakai bersama. Tidak mewah. Tapi cukup.
 
@@ -420,7 +420,7 @@ David memandangi cangkirnya. Uap teh naik, bergulung, hilang.
 
 David tertawa kecil, kaget.
 
-Melia, yang sejak tadi diam, mencondongkan tubuh. "Tanyain soal Jakarta," bisiknya. "Kenapa aku ngerasa beda di sini."
+Melia, yang sejak tadi diam, mencondongkan tubuh. "Tanyain soal pindah," bisiknya. "Kenapa aku ngerasa beda di sini."
 
 David ragu. Lalu: "Temenku nanya. Katanya dia ngerasa beda sejak pindah ke sini. Kayak... lebih tipis."
 
