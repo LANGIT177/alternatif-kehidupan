@@ -192,6 +192,8 @@ kbd {
 .btn--small { --btn-pad: 0.55rem 1rem; min-height: 2.4rem; font-size: 0.72rem; }
 .btn--quiet { border-color: var(--line-strong); color: var(--text); background: transparent; }
 .btn--quiet:hover { border-color: var(--accent); color: var(--accent-ink); }
+.btn--quiet.is-armed { border-color: #c9604f; color: #e48a79; }
+html[data-theme="sepia"] .btn--quiet.is-armed, html[data-theme="terang"] .btn--quiet.is-armed { color: #a1412f; border-color: #a1412f; }
 
 .page-toc .btn--ghost, .page-chapter .btn--ghost { color: var(--text); border-color: var(--line-strong); background: transparent; }
 .page-toc .btn--ghost:hover { border-color: var(--accent); color: var(--accent-ink); }

@@ -92,7 +92,7 @@
     function build() {
       var AC = window.AudioContext || window.webkitAudioContext;
       if (!AC) return false;
-      ctx = new AC();
+      try { ctx = new AC(); } catch (e) { return false; }
       master = ctx.createGain();
       master.gain.value = 0;
       master.connect(ctx.destination);
@@ -169,7 +169,9 @@
     function start() {
       if (!built && !build()) { toast('Browser ini belum mendukung suara hujan.'); return; }
       clearTimeout(suspendTimer);
-      if (ctx.state !== 'running') ctx.resume();
+      if (ctx.state !== 'running') {
+        try { var r = ctx.resume(); if (r && r.catch) r.catch(function () { toast('Suara hujan ditolak oleh browser.'); }); } catch (e) { /* abaikan */ }
+      }
       running = true;
       master.gain.cancelScheduledValues(ctx.currentTime);
       master.gain.setTargetAtTime(level(), ctx.currentTime, 0.7);
@@ -286,8 +288,25 @@
       });
     }
 
-    form.querySelector('[data-reset]').addEventListener('click', function () {
-      if (!window.confirm('Hapus semua progres baca dan penanda di perangkat ini?')) return;
+    // Konfirmasi di dalam halaman (ketuk dua kali), tanpa dialog browser.
+    var resetBtn = form.querySelector('[data-reset]');
+    var resetLabel = resetBtn.textContent;
+    var resetArmed = null;
+    resetBtn.addEventListener('click', function () {
+      if (!resetArmed) {
+        resetBtn.textContent = 'Ketuk sekali lagi untuk menghapus';
+        resetBtn.classList.add('is-armed');
+        resetArmed = setTimeout(function () {
+          resetArmed = null;
+          resetBtn.textContent = resetLabel;
+          resetBtn.classList.remove('is-armed');
+        }, 4000);
+        return;
+      }
+      clearTimeout(resetArmed);
+      resetArmed = null;
+      resetBtn.textContent = resetLabel;
+      resetBtn.classList.remove('is-armed');
       store.remove('ak:progress');
       store.remove('ak:last');
       store.remove('ak:bookmarks');

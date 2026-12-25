@@ -678,7 +678,7 @@ function head({ depth, title, description, pagePath, ogType = 'article', scripts
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>${escHtml(title)}</title>
+<title>${escHtml(title)}</title>${args.artifact ? `\n<meta name="claude:search" content="Web novel psikologis berbahasa Indonesia berjudul Alternatif Kehidupan. Sampul sinematik berupa jendela kamar yang diguyur hujan, daftar bab, dan halaman baca dengan tema malam, sepia, atau terang. Pembaca bisa melanjutkan bacaan, menandai posisi, mengatur huruf, dan menyalakan suara hujan. Mirip aplikasi baca novel atau e-reader.">` : ''}
 <meta name="description" content="${escAttr(description)}">
 <meta name="theme-color" content="#101722">
 <meta name="color-scheme" content="dark light">
