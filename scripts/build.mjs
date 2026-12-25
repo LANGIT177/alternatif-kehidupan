@@ -255,7 +255,9 @@ async function copyDir(from, to) {
 await rm(OUT, { recursive: true, force: true });
 await mkdir(OUT, { recursive: true });
 const SRC_ASSETS = path.join(ROOT, 'src/assets');
-await copyDir(path.join(SRC_ASSETS, 'fonts'), path.join(OUT, 'assets/fonts'));
+// Mode --artifact (pratinjau di claude.ai): huruf dimuat dari Google Fonts, bukan file lokal.
+const ARTIFACT = !!args.artifact;
+if (!ARTIFACT) await copyDir(path.join(SRC_ASSETS, 'fonts'), path.join(OUT, 'assets/fonts'));
 await copyDir(path.join(SRC_ASSETS, 'img'), path.join(OUT, 'assets/img'));
 
 const CSS_ORDER = ['base.css', 'home.css', 'reader.css', 'scenes.css'];
@@ -263,6 +265,7 @@ let css = '';
 for (const f of CSS_ORDER) {
   css += `/* ==== ${f} ==== */\n` + (await readFile(path.join(SRC_ASSETS, 'css', f), 'utf8')) + '\n';
 }
+if (ARTIFACT) css = css.replace(/@font-face\s*\{[^}]*\}\s*/g, '');
 await mkdir(path.join(OUT, 'assets/css'), { recursive: true });
 await writeFile(path.join(OUT, 'assets/css/main.css'), css);
 assetVersion['css/main.css'] = hash(css);
@@ -685,8 +688,8 @@ function head({ depth, title, description, pagePath, ogType = 'article', scripts
 <link rel="icon" href="${asset(depth, 'img/favicon.svg')}" type="image/svg+xml">
 <link rel="icon" href="${asset(depth, 'img/favicon-32.png')}" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="${asset(depth, 'img/apple-touch-icon.png')}">
-<link rel="preload" href="${relRoot(depth)}assets/fonts/lora-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="${relRoot(depth)}assets/fonts/cormorant-garamond-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+${ARTIFACT ? '<link rel="preconnect" href="https://fonts.googleapis.com">\n<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Lora:ital,wght@0,400;0,600;1,400&display=swap">' : `<link rel="preload" href="${relRoot(depth)}assets/fonts/lora-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="${relRoot(depth)}assets/fonts/cormorant-garamond-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>`}
 <link rel="stylesheet" href="${asset(depth, 'css/main.css')}">
 ${og.join('\n')}
 <script>${PREF_SCRIPT}</script>

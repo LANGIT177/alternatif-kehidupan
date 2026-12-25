@@ -1,44 +1,41 @@
 name: Terbitkan ke GitHub Pages
 
+# Setiap perubahan di branch main dibangun ulang, lalu hasilnya ditaruh di branch gh-pages.
+# GitHub Pages menyajikan branch gh-pages (aktif otomatis sejak branch itu ada).
+
 on:
   push:
     branches: [main]
   workflow_dispatch:
 
 permissions:
-  contents: read
-  pages: write
-  id-token: write
+  contents: write
 
 concurrency:
   group: pages
   cancel-in-progress: true
 
 jobs:
-  build:
+  terbit:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-node@v5
         with:
           node-version: 22
-      - name: Siapkan GitHub Pages
-        id: pages
-        uses: actions/configure-pages@v5
       - name: Bangun situs dari naskah
-        run: node scripts/build.mjs --out=_site --site-url="${{ steps.pages.outputs.base_url }}"
-      - name: Unggah hasil
-        uses: actions/upload-pages-artifact@v5
-        with:
-          path: _site
-
-  deploy:
-    needs: build
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - name: Terbitkan
-        id: deployment
-        uses: actions/deploy-pages@v5
+        run: |
+          OWNER="${GITHUB_REPOSITORY_OWNER,,}"
+          REPO="${GITHUB_REPOSITORY#*/}"
+          node scripts/build.mjs --out=_site --site-url="https://${OWNER}.github.io/${REPO}/"
+      - name: Taruh hasil di branch gh-pages
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          cd _site
+          git init -q -b gh-pages
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Terbitkan ${GITHUB_SHA::7}"
+          git push -f "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" gh-pages

@@ -105,7 +105,11 @@ Daftar bab, navigasi bab, progres baca otomatis, tombol *Lanjutkan Membaca*, pen
 
 ## Penerbitan
 
-GitHub Pages harus memakai sumber **GitHub Actions** (Settings → Pages → Build and deployment → Source: GitHub Actions). Setelah itu setiap push ke `main` akan diterbitkan otomatis. Status bisa dilihat di tab **Actions**.
+Workflow `.github/workflows/deploy.yml` berjalan setiap ada push ke `main`: ia membangun situs dari naskah, lalu menaruh hasilnya di branch `gh-pages`. GitHub Pages menyajikan branch itu di `https://NAMA-AKUN.github.io/alternatif-kehidupan/`. Status setiap terbitan terlihat di tab **Actions**.
+
+Jangan mengedit branch `gh-pages` secara langsung: isinya ditimpa setiap kali workflow berjalan. Ubah naskah atau tampilan di `main`.
+
+Jika suatu saat situs tidak muncul, periksa Settings → Pages → Build and deployment: Source harus **Deploy from a branch**, branch **gh-pages**, folder **/ (root)**.
 
 ## Aset pihak ketiga
 
