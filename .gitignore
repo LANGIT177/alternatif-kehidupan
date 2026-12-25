@@ -1,0 +1,20 @@
+# Hasil build (dibuat otomatis oleh GitHub Actions)
+dist/
+_site/
+
+# Jangan pernah unggah naskah asli, catatan editorial, atau rahasia
+*.docx
+*.doc
+editorial/
+catatan-editorial*
+.env
+.env.*
+*.pem
+*.key
+
+# Sistem & editor
+.DS_Store
+Thumbs.db
+node_modules/
+.vscode/
+.idea/

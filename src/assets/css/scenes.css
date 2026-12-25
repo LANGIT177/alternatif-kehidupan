@@ -1,0 +1,40 @@
+/* Suasana tiap bagian. Ilustrasinya ada di SVG yang dibuat scripts/build.mjs;
+   di sini hanya warna dasar dan nada cahaya, supaya perpindahannya halus:
+   dari keterasingan yang dingin menuju penerimaan yang hangat. */
+
+.chapter-hero[data-scene="prolog"]       { background: #0d121a; }
+.chapter-hero[data-scene="bab-1"]        { background: #2a3846; }
+.chapter-hero[data-scene="bab-2"]        { background: #0a0e15; }
+.chapter-hero[data-scene="bab-3"]        { background: #191c23; }
+.chapter-hero[data-scene="bab-4"]        { background: #3a3a42; }
+.chapter-hero[data-scene="bab-5"]        { background: #0b0f16; }
+.chapter-hero[data-scene="bab-6"]        { background: #0b111a; }
+.chapter-hero[data-scene="epilog"]       { background: #6e5249; }
+.chapter-hero[data-scene="epilog-akhir"] { background: #1b2533; }
+
+/* Nada cahaya: lapisan warna tipis di atas ilustrasi */
+.chapter-hero .ch-scene::before {
+  content: "";
+  position: absolute; inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  mix-blend-mode: soft-light;
+  background: var(--scene-tint, transparent);
+}
+.chapter-hero .ch-scene::after { z-index: 2; }
+.chapter-hero .rain-canvas { z-index: 1; }
+.chapter-hero[data-scene="prolog"]       { --scene-tint: radial-gradient(ellipse at 75% 30%, rgba(197, 164, 119, 0.25), transparent 60%); }
+.chapter-hero[data-scene="bab-1"]        { --scene-tint: linear-gradient(180deg, rgba(210, 222, 232, 0.18), transparent 70%); }
+.chapter-hero[data-scene="bab-2"]        { --scene-tint: radial-gradient(ellipse at 50% 80%, rgba(159, 194, 230, 0.2), transparent 55%); }
+.chapter-hero[data-scene="bab-3"]        { --scene-tint: linear-gradient(135deg, rgba(240, 220, 180, 0.2), transparent 60%); }
+.chapter-hero[data-scene="bab-4"]        { --scene-tint: linear-gradient(110deg, rgba(240, 200, 138, 0.3), transparent 45%, rgba(100, 130, 160, 0.25)); }
+.chapter-hero[data-scene="bab-5"]        { --scene-tint: radial-gradient(ellipse at 50% 0%, rgba(228, 237, 247, 0.22), transparent 60%); }
+.chapter-hero[data-scene="bab-6"]        { --scene-tint: linear-gradient(180deg, rgba(52, 70, 90, 0.35), transparent 70%); }
+.chapter-hero[data-scene="epilog"]       { --scene-tint: radial-gradient(ellipse at 72% 70%, rgba(255, 220, 160, 0.3), transparent 60%); }
+.chapter-hero[data-scene="epilog-akhir"] { --scene-tint: linear-gradient(180deg, rgba(130, 147, 165, 0.2), rgba(197, 164, 119, 0.12)); }
+
+/* Di tema terang/sepia, ilustrasi tetap gelap seperti foto, lalu memudar ke kertas */
+html[data-theme="sepia"] .ch-scene::after,
+html[data-theme="terang"] .ch-scene::after {
+  background: linear-gradient(180deg, rgba(8, 12, 18, 0.3) 0%, rgba(8, 12, 18, 0) 30%, rgba(8, 12, 18, 0.1) 50%, color-mix(in srgb, var(--bg) 70%, transparent) 78%, var(--bg) 96%);
+}

@@ -1,0 +1,523 @@
+/* Pembaca, daftar bab, penanda */
+
+/* --- Bilah atas --- */
+.read-progress {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 41;
+  height: 2px;
+  background: transparent;
+  pointer-events: none;
+}
+.read-progress span {
+  display: block;
+  height: 100%;
+  width: 100%;
+  transform-origin: 0 50%;
+  transform: scaleX(0);
+  background: linear-gradient(90deg, var(--rain), var(--accent));
+}
+
+.reader-bar {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 40;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 0.5rem;
+  height: calc(3.4rem + env(safe-area-inset-top));
+  padding: env(safe-area-inset-top) max(0.5rem, env(safe-area-inset-right)) 0 max(0.5rem, env(safe-area-inset-left));
+  background: var(--bar-bg);
+  backdrop-filter: blur(12px) saturate(1.1);
+  -webkit-backdrop-filter: blur(12px) saturate(1.1);
+  border-bottom: 1px solid var(--line);
+  color: var(--text);
+  transition: transform 0.35s var(--ease), background-color 0.4s var(--ease);
+}
+.reader-bar.is-hidden { transform: translateY(-100%); }
+.reader-bar--static { position: sticky; }
+.page-chapter .reader-bar.is-over-hero {
+  background: linear-gradient(180deg, rgba(8, 12, 18, 0.7), rgba(8, 12, 18, 0));
+  border-bottom-color: transparent;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  color: var(--ivory);
+}
+.rb-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-width: 2.75rem;
+  height: 2.75rem;
+  padding: 0 0.6rem;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: inherit;
+  font-family: var(--font-ui);
+  font-size: 0.82rem;
+  text-decoration: none;
+  cursor: pointer;
+  justify-content: center;
+}
+.rb-btn svg { width: 1.3rem; height: 1.3rem; flex: none; }
+.rb-btn:hover { background: rgba(130, 147, 165, 0.14); }
+.rb-btn__text { letter-spacing: 0.04em; }
+.rb-title {
+  margin: 0;
+  min-width: 0;
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 0.6rem;
+  font-family: var(--font-ui);
+  font-size: 0.8rem;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.rb-label { color: var(--muted); letter-spacing: 0.12em; text-transform: uppercase; font-size: 0.68rem; }
+.is-over-hero .rb-label { color: rgba(234, 228, 217, 0.7); }
+.rb-name { overflow: hidden; text-overflow: ellipsis; font-family: var(--font-display); font-size: 1.05rem; letter-spacing: 0.02em; }
+.rb-left { color: var(--muted); font-size: 0.72rem; }
+.is-over-hero .rb-left { display: none; }
+.rb-actions { display: flex; align-items: center; gap: 0.1rem; }
+[data-bookmark][aria-pressed="true"] { color: var(--accent); }
+[data-bookmark][aria-pressed="true"] .bm-fill { fill: currentColor; }
+
+/* --- Kepala bab --- */
+.chapter-hero {
+  position: relative;
+  height: clamp(22rem, 62vh, 36rem);
+  display: grid;
+  align-items: end;
+  overflow: hidden;
+  isolation: isolate;
+  color: var(--ivory);
+  background: #0b1018;
+}
+.ch-scene { position: absolute; inset: 0; z-index: -1; }
+.ch-scene__art { position: absolute; inset: 0; width: 100%; height: 100%; }
+.ch-scene .rain-canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.ch-scene::after {
+  content: "";
+  position: absolute; inset: 0;
+  background:
+    linear-gradient(180deg, rgba(8, 12, 18, 0.35) 0%, rgba(8, 12, 18, 0) 30%, rgba(8, 12, 18, 0.25) 55%, rgba(8, 12, 18, 0.88) 84%, var(--bg) 100%);
+}
+.ch-heading {
+  width: min(var(--measure), 100%);
+  margin: 0 auto;
+  padding: 0 1.5rem 2.6rem;
+  text-align: center;
+}
+.ch-label {
+  margin: 0 0 0.6rem;
+  font-family: var(--font-ui);
+  font-size: 0.72rem;
+  letter-spacing: 0.38em;
+  text-transform: uppercase;
+  color: var(--amber);
+  text-shadow: 0 1px 12px rgba(0, 0, 0, 0.6);
+}
+.ch-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: clamp(2.3rem, 6vw, 4rem);
+  line-height: 1.02;
+  letter-spacing: 0.01em;
+  text-wrap: balance;
+  text-shadow: 0 2px 30px rgba(0, 0, 0, 0.55);
+}
+html[data-theme="sepia"] .ch-title, html[data-theme="terang"] .ch-title { color: var(--text); text-shadow: none; }
+html[data-theme="sepia"] .ch-label, html[data-theme="terang"] .ch-label { color: var(--accent); text-shadow: none; }
+html[data-theme="sepia"] .ch-meta, html[data-theme="terang"] .ch-meta { color: var(--muted); }
+.ch-meta { margin: 0.9rem 0 0; font-family: var(--font-ui); font-size: 0.78rem; letter-spacing: 0.08em; color: rgba(234, 228, 217, 0.72); }
+
+@media (prefers-reduced-motion: no-preference) {
+  html:not([data-motion="reduce"]) .ch-heading > * { animation: fade-up 1s var(--ease) both; }
+  html:not([data-motion="reduce"]) .ch-title { animation-delay: 0.12s; }
+  html:not([data-motion="reduce"]) .ch-meta { animation-delay: 0.24s; }
+  html:not([data-motion="reduce"]) .ch-scene__art { animation: scene-in 1.6s var(--ease) both; }
+}
+@keyframes fade-up { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+@keyframes scene-in { from { opacity: 0; transform: scale(1.03); } to { opacity: 1; transform: none; } }
+
+/* --- Teks cerita --- */
+.prose {
+  width: min(var(--measure), 100%);
+  margin: 0 auto;
+  padding: 1.4rem 1.5rem 2rem;
+  font-size: var(--reader-size);
+  line-height: var(--reader-leading);
+  color: var(--text);
+  overflow-wrap: break-word;
+}
+.prose p { position: relative; margin: 0 0 1.05em; text-wrap: pretty; }
+.prose em { font-style: italic; }
+.prose strong { font-weight: 600; }
+.prose > p:first-of-type::first-letter,
+.prose > .epigraph + p::first-letter {
+  float: left;
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 3.6em;
+  line-height: 0.82;
+  padding: 0.08em 0.1em 0 0;
+  color: var(--accent);
+}
+
+.scene-break {
+  height: 1.5rem;
+  margin: 2.6rem auto;
+  border: 0;
+  background: currentColor;
+  color: var(--accent);
+  opacity: 0.75;
+  -webkit-mask: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 24'><path d='M8 12h34M78 12h34' stroke='black' stroke-width='.8'/><path d='M60 3.5c-6.5 2.2-10.5 5.8-10.5 9.6 0 3.2 2.8 5.6 6.4 5.9L60 22l4.1-3c3.6-.3 6.4-2.7 6.4-5.9 0-3.8-4-7.4-10.5-9.6z' fill='none' stroke='black' stroke-width='1.1'/><path d='M60 5.5v14.8M60 11l-4-2.4M60 14l4.4-2.6' stroke='black' stroke-width='.8' fill='none'/></svg>") center / 7.5rem 1.5rem no-repeat;
+  mask: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 24'><path d='M8 12h34M78 12h34' stroke='black' stroke-width='.8'/><path d='M60 3.5c-6.5 2.2-10.5 5.8-10.5 9.6 0 3.2 2.8 5.6 6.4 5.9L60 22l4.1-3c3.6-.3 6.4-2.7 6.4-5.9 0-3.8-4-7.4-10.5-9.6z' fill='none' stroke='black' stroke-width='1.1'/><path d='M60 5.5v14.8M60 11l-4-2.4M60 14l4.4-2.6' stroke='black' stroke-width='.8' fill='none'/></svg>") center / 7.5rem 1.5rem no-repeat;
+}
+
+.scene-label {
+  margin: 3.2rem 0 1.6rem;
+  text-align: center;
+  font-family: var(--font-ui);
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.34em;
+  text-transform: uppercase;
+  color: var(--accent-ink);
+}
+.scene-label::before, .scene-label::after {
+  content: "";
+  display: inline-block;
+  width: 1.6rem;
+  height: 1px;
+  margin: 0 0.9rem;
+  vertical-align: middle;
+  background: currentColor;
+  opacity: 0.5;
+}
+.prose > .scene-label:first-child { margin-top: 1rem; }
+
+.epigraph {
+  margin: 0.6rem auto 2.6rem;
+  max-width: 26rem;
+  text-align: center;
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.22em;
+  line-height: 1.45;
+  color: var(--text-soft);
+}
+.epigraph p { margin: 0; }
+.epigraph::after { content: ""; display: block; width: 2.4rem; height: 1px; margin: 1.6rem auto 0; background: var(--accent); opacity: 0.6; }
+
+/* Pesan ponsel */
+.msgs {
+  margin: 1.5em 0 1.6em;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  font-family: var(--font-ui);
+  font-size: 0.86em;
+  line-height: 1.5;
+}
+.msgs__head {
+  align-self: center;
+  margin: 0 0 0.35rem !important;
+  padding: 0.2rem 0.8rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+}
+.prose .msg {
+  max-width: min(84%, 26rem);
+  margin: 0;
+  padding: 0.55rem 0.9rem;
+  border-radius: 1.15rem;
+  text-wrap: pretty;
+}
+.msg--in { align-self: flex-start; background: var(--bubble-in); border-bottom-left-radius: 0.35rem; }
+.msg--out { align-self: flex-end; background: var(--bubble-out); border: 1px solid var(--bubble-out-line); border-bottom-right-radius: 0.35rem; }
+
+/* Kliping berita */
+.clipping {
+  margin: 2rem 0 2.2rem;
+  padding: 1.4rem 1.5rem 1.2rem;
+  background: #ece5d7;
+  color: #2b251e;
+  border-radius: 3px;
+  box-shadow: 0 1px 0 rgba(0, 0, 0, 0.08), 0 14px 34px rgba(0, 0, 0, 0.28);
+  font-size: 0.9em;
+  line-height: 1.65;
+}
+.clipping__kicker {
+  margin: 0 0 0.6rem;
+  font-family: var(--font-ui);
+  font-size: 0.66rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: #7c6b55;
+}
+.prose .clipping__head {
+  margin: 0 0 0.9rem;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1.45em;
+  line-height: 1.18;
+  color: #1f1a14;
+}
+.clipping__body p { margin: 0 0 0.75em; }
+
+/* Kilas balik */
+.flashback {
+  position: relative;
+  margin: 2.4rem 0 2.6rem;
+  padding: 1.6rem 1.4rem 0.8rem 1.6rem;
+  font-style: italic;
+  color: var(--text-soft);
+  background: var(--flash-bg);
+  border-left: 2px solid var(--mist);
+  border-radius: 0 0.6rem 0.6rem 0;
+}
+.flashback em { font-style: normal; }
+.prose .flashback__when {
+  font-style: normal;
+  font-family: var(--font-ui);
+  font-size: 0.7rem;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+/* Puisi, papan nama, penutup */
+.poem {
+  margin: 2rem auto;
+  max-width: 22rem;
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.22em;
+  line-height: 1.55;
+  color: var(--text-soft);
+  text-align: center;
+}
+.poem p { margin: 0; }
+.prose .plaque {
+  display: grid;
+  gap: 0.25rem;
+  width: fit-content;
+  margin: 1.6rem auto 1.8rem;
+  padding: 0.9rem 1.6rem;
+  border: 1px solid var(--line-strong);
+  border-radius: 4px;
+  text-align: center;
+  font-family: var(--font-ui);
+  background: linear-gradient(160deg, rgba(255, 255, 255, 0.06), transparent);
+}
+.plaque span:first-child { font-size: 0.86em; letter-spacing: 0.16em; font-weight: 600; }
+.plaque span + span { font-size: 0.7em; letter-spacing: 0.24em; text-transform: uppercase; color: var(--muted); }
+.coda { margin: 4.5rem 0 1rem; text-align: center; }
+.coda p:first-child { font-family: var(--font-display); font-size: 1.4em; letter-spacing: 0.3em; text-transform: uppercase; color: var(--accent-ink); }
+.coda p:nth-child(2) { font-family: var(--font-display); font-style: italic; font-size: 1.25em; color: var(--text-soft); }
+.coda p:last-child { font-family: var(--font-ui); font-size: 0.75em; letter-spacing: 0.2em; color: var(--muted); }
+
+/* Penanda di paragraf */
+.prose [data-bookmarked]::before {
+  content: "";
+  position: absolute;
+  left: -1.15rem;
+  top: 0.4em;
+  width: 0.45rem;
+  height: 0.85rem;
+  background: var(--accent);
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 72%, 0 100%);
+}
+.prose .msgs[data-bookmarked], .prose .clipping[data-bookmarked], .prose .poem[data-bookmarked], .prose .plaque[data-bookmarked], .prose .coda[data-bookmarked], .prose .scene-label[data-bookmarked] { position: relative; }
+.prose :target { scroll-margin-top: 5rem; }
+.prose .is-flash { animation: flash 2.2s var(--ease); }
+@keyframes flash { 0% { background: rgba(197, 164, 119, 0.22); } 100% { background: transparent; } }
+
+/* --- Akhir bab --- */
+.chapter-end {
+  position: relative;
+  width: min(36rem, 100%);
+  margin: 0 auto;
+  padding: 2rem 1.5rem 5rem;
+  text-align: center;
+}
+.chapter-end__fade {
+  position: absolute;
+  left: 50%;
+  top: -3rem;
+  width: 100vw;
+  height: 12rem;
+  transform: translateX(-50%);
+  background: linear-gradient(180deg, transparent, var(--bg-2) 70%);
+  z-index: -1;
+}
+.chapter-end::after {
+  content: "";
+  position: absolute;
+  left: 50%; top: 9rem; bottom: 0;
+  width: 100vw;
+  transform: translateX(-50%);
+  background: var(--bg-2);
+  z-index: -1;
+}
+.chapter-end__mark { color: var(--accent); margin-bottom: 2rem; }
+.chapter-end__mark .leaf { width: 7.5rem; height: 1.5rem; margin: 0 auto; }
+.chapter-end__mark p {
+  margin: 0.8rem 0 0;
+  font-family: var(--font-ui);
+  font-size: 0.7rem;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.next-card {
+  position: relative;
+  display: grid;
+  gap: 0.2rem;
+  padding: 1.5rem 3.5rem 1.5rem 1.6rem;
+  text-align: left;
+  text-decoration: none;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius);
+  background: var(--bg);
+  transition: border-color 0.25s var(--ease), transform 0.25s var(--ease);
+}
+.next-card:hover { border-color: var(--accent); }
+.next-card__kicker { font-family: var(--font-ui); font-size: 0.68rem; letter-spacing: 0.26em; text-transform: uppercase; color: var(--muted); }
+.next-card__label { font-family: var(--font-ui); font-size: 0.8rem; color: var(--accent-ink); }
+.next-card__title { font-family: var(--font-display); font-size: 1.6rem; line-height: 1.15; }
+.next-card__arrow { position: absolute; right: 1.2rem; top: 50%; transform: translateY(-50%); color: var(--accent); }
+.next-card__arrow svg { width: 1.6rem; height: 1.6rem; }
+.chapter-end__row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 1.4rem;
+}
+.chapter-end__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  min-height: 2.75rem;
+  padding: 0 0.6rem;
+  font-family: var(--font-ui);
+  font-size: 0.82rem;
+  color: var(--muted);
+  text-decoration: none;
+}
+.chapter-end__link svg { width: 1.1rem; height: 1.1rem; }
+.chapter-end__link:hover { color: var(--text); }
+
+/* --- Ajakan melanjutkan --- */
+.resume {
+  position: fixed;
+  left: 50%;
+  bottom: calc(1.2rem + env(safe-area-inset-bottom));
+  z-index: 45;
+  display: flex;
+  align-items: center;
+  gap: 0.2rem;
+  max-width: calc(100vw - 2rem);
+  padding: 0.3rem 0.3rem 0.3rem 0.4rem;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  background: var(--bg-2);
+  box-shadow: var(--shadow);
+  transform: translateX(-50%);
+}
+.resume__go {
+  padding: 0.6rem 0.9rem;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  font-family: var(--font-ui);
+  font-size: 0.86rem;
+  color: var(--text);
+  cursor: pointer;
+}
+.resume__go:hover { color: var(--accent-ink); }
+.resume__close { width: 2.4rem; height: 2.4rem; }
+
+/* --- Daftar bab --- */
+.toc-page { width: min(44rem, 100%); margin: 0 auto; padding: 3rem 1.5rem 4rem; }
+.toc-page__head { text-align: center; margin-bottom: 2.6rem; }
+.toc-page__kicker { margin: 0; font-family: var(--font-ui); font-size: 0.72rem; letter-spacing: 0.34em; text-transform: uppercase; color: var(--muted); }
+.toc-page__title { margin: 0.4rem 0 0.6rem; font-family: var(--font-display); font-weight: 500; font-size: clamp(2.4rem, 7vw, 3.6rem); }
+.toc-page__meta { margin: 0; font-family: var(--font-ui); font-size: 0.82rem; color: var(--muted); }
+.toc-page__resume { margin: 1.6rem 0 0; }
+
+.toc-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+.toc-item { border-bottom: 1px solid var(--line); }
+.toc-link {
+  display: grid;
+  grid-template-columns: 8.6rem 1fr auto;
+  align-items: baseline;
+  gap: 1rem;
+  padding: 1.15rem 0.4rem;
+  text-decoration: none;
+  transition: background-color 0.2s var(--ease);
+}
+.toc-link:hover { background: rgba(130, 147, 165, 0.07); }
+.toc-num { font-family: var(--font-ui); font-size: 0.72rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--accent-ink); }
+.toc-title { font-family: var(--font-display); font-size: 1.45rem; line-height: 1.2; }
+.toc-meta { display: grid; justify-items: end; gap: 0.15rem; font-family: var(--font-ui); font-size: 0.74rem; color: var(--muted); white-space: nowrap; }
+.toc-status:empty { display: none; }
+.toc-status { color: var(--muted); }
+.toc-item[data-state="done"] .toc-status { color: var(--accent-ink); }
+.toc-item[data-state="reading"] .toc-status { color: var(--text-soft); }
+.toc-item[data-current] .toc-title::after {
+  content: "";
+  display: inline-block;
+  width: 0.45rem; height: 0.45rem;
+  margin-left: 0.6rem;
+  border-radius: 50%;
+  background: var(--accent);
+  vertical-align: middle;
+}
+.toc-list--compact .toc-link { grid-template-columns: 7.8rem 1fr auto; padding: 0.95rem 0.2rem; }
+.toc-list--compact .toc-title { font-size: 1.25rem; }
+.page-home .toc-list, .page-home .toc-item { border-color: rgba(130, 147, 165, 0.2); }
+.page-home .toc-num { color: var(--amber); }
+
+/* Penanda */
+.bookmarks { margin-top: 3.5rem; }
+.bookmarks__list { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.7rem; }
+.bookmark {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: start;
+  gap: 0.5rem;
+  padding: 0.9rem 0.6rem 0.9rem 1.1rem;
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--accent);
+  border-radius: 0.6rem;
+  background: var(--bg-2);
+}
+.bookmark__link { text-decoration: none; display: grid; gap: 0.25rem; }
+.bookmark__where { font-family: var(--font-ui); font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent-ink); }
+.bookmark__text { font-style: italic; color: var(--text-soft); line-height: 1.5; }
+.bookmark__link:hover .bookmark__text { color: var(--text); }
+
+@media (max-width: 640px) {
+  .rb-btn__text { display: none; }
+  .rb-title { justify-content: flex-start; padding-left: 0.2rem; }
+  .rb-label { display: none; }
+  .rb-left { display: none; }
+  .prose { padding-inline: 1.3rem; }
+  .prose [data-bookmarked]::before { left: -0.95rem; }
+  .chapter-hero { height: clamp(19rem, 52vh, 28rem); }
+  .toc-link { grid-template-columns: 1fr auto; gap: 0.2rem 0.8rem; }
+  .toc-num { grid-column: 1 / -1; }
+  .toc-list--compact .toc-link { grid-template-columns: 1fr auto; }
+  .next-card__title { font-size: 1.4rem; }
+}
